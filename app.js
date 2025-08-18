@@ -9,7 +9,7 @@ const data = await read("./data.json");
 console.log(data);
 
 data.age = 18;
-await write("./data.json", data)
+await write("./data.json", data);
 } catch(err){
     console.log("Error");
 }
