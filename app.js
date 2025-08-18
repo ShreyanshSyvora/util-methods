@@ -11,7 +11,7 @@ console.log(data);
 data.age = 18;
 await write("./data.json", data);
 } catch(err){
-    console.log("Error",err)
+    console.log("Error");
 }
 
 // const __filename = fileURLToPath(import.meta.url);
