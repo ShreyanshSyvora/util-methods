@@ -35,7 +35,7 @@
 pre-commit:
   commands:
     lint:
-      run: "eslint . --ext .js --fix && git add"
-      files: "**/*.js"
+      run: "eslint . --ext .js --fix"
+      
 
 
